@@ -1,0 +1,35 @@
+{
+  "synthetic": false,
+  "sources": {
+    "gpqa": "Idavidrein/gpqa",
+    "mmlu": "TIGER-Lab/MMLU-Pro"
+  },
+  "revisions": {
+    "gpqa": "83022cefff930aea54f654c0b282e74b9eeda5c6",
+    "mmlu": "b189ec765aa7ed75c8acfea42df31fdae71f97be"
+  },
+  "seed": 42,
+  "digest": "4a570d3923dcbca1346b3d4b861640af38103276c67cfad5c059886e6b0b7522",
+  "counts": [
+    {
+      "benchmark": "gpqa",
+      "split": "dev",
+      "n": 50
+    },
+    {
+      "benchmark": "gpqa",
+      "split": "test",
+      "n": 148
+    },
+    {
+      "benchmark": "mmlu",
+      "split": "dev",
+      "n": 100
+    },
+    {
+      "benchmark": "mmlu",
+      "split": "test",
+      "n": 300
+    }
+  ]
+}

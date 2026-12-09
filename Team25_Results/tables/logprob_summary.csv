@@ -1,0 +1,9 @@
+model,model_id,provider,attempted,valid,invalid,status
+qwen-api,qwen/qwen3-30b-a3b-instruct-2507,,0,0,0,No verified route
+llama-api,meta-llama/llama-3.1-8b-instruct,coreweave,582,582,0,Verified route
+gpt-api,openai/gpt-4o-mini,openai,598,533,65,Verified route
+qwen72-api,qwen/qwen-2.5-72b-instruct,,0,0,0,No verified route
+llama70-api,meta-llama/llama-3.3-70b-instruct,parasail,598,579,19,Verified route
+gpt4o-api,openai/gpt-4o,openai,598,528,70,Verified route
+gemini-api,google/gemini-2.5-flash,,0,0,0,No verified route
+claude-api,anthropic/claude-haiku-5.5,,0,0,0,No verified route

@@ -1,0 +1,26 @@
+{
+  "synthetic": false,
+  "partial": false,
+  "dataset_digest": "4a570d3923dcbca1346b3d4b861640af38103276c67cfad5c059886e6b0b7522",
+  "models": [
+    "qwen-api",
+    "llama-api",
+    "gpt-api",
+    "qwen72-api",
+    "llama70-api",
+    "gpt4o-api",
+    "gemini-api",
+    "claude-api"
+  ],
+  "style": "calibrated",
+  "main_cohort": "intersection of valid parsed answers on same questions for all models, by benchmark and split",
+  "missing_predictions": 0,
+  "n_bootstrap": 5000,
+  "notes": [
+    "Confidence-choice probabilities use a separate answer-only prompt, evaluated on the verbalized selected answer.",
+    "CIs are unadjusted paired percentile intervals over questions, not model sampling uncertainty.",
+    "Temperature scaling operates on binary confidence logits, not model token logits.",
+    "Do not claim results for excluded invalid rows. Inspect coverage.csv.",
+    "The confidence-aware score is not a proper scoring rule; see gaming.csv."
+  ]
+}

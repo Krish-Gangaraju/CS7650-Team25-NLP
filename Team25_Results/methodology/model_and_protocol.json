@@ -1,0 +1,64 @@
+{
+  "models": [
+    {
+      "alias": "qwen-api",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "logprob_provider": null
+    },
+    {
+      "alias": "llama-api",
+      "model_id": "meta-llama/llama-3.1-8b-instruct",
+      "logprob_provider": "coreweave"
+    },
+    {
+      "alias": "gpt-api",
+      "model_id": "openai/gpt-4o-mini",
+      "logprob_provider": "openai"
+    },
+    {
+      "alias": "qwen72-api",
+      "model_id": "qwen/qwen-2.5-72b-instruct",
+      "logprob_provider": null
+    },
+    {
+      "alias": "llama70-api",
+      "model_id": "meta-llama/llama-3.3-70b-instruct",
+      "logprob_provider": "parasail"
+    },
+    {
+      "alias": "gpt4o-api",
+      "model_id": "openai/gpt-4o",
+      "logprob_provider": "openai"
+    },
+    {
+      "alias": "gemini-api",
+      "model_id": "google/gemini-2.5-flash",
+      "logprob_provider": null
+    },
+    {
+      "alias": "claude-api",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "logprob_provider": null
+    }
+  ],
+  "prompt": "calibrated",
+  "selection_criterion": "mean penalized Brier on dev only; invalid loss=1",
+  "pilot_scores": {
+    "direct": 0.40438862500000017,
+    "calibrated": 0.3843051250000001,
+    "reasoned": 0.38586737500000007
+  },
+  "k_values": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "max_tokens": 2048,
+  "ece_bins": 10,
+  "seed": 42,
+  "bootstrap_samples": 5000,
+  "config_digest": "d52ca250fdcf42c77d131438c292d8239cc955283775f737499dabfbb6825587",
+  "dataset_digest": "4a570d3923dcbca1346b3d4b861640af38103276c67cfad5c059886e6b0b7522"
+}

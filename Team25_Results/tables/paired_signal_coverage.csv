@@ -1,0 +1,9 @@
+benchmark,model,dev_n,test_n,main_dev_n,main_test_n
+gpqa,llama-api,22,80,22,80
+gpqa,gpt-api,22,80,22,80
+gpqa,llama70-api,22,78,22,80
+gpqa,gpt4o-api,22,80,22,80
+mmlu,llama-api,80,239,80,239
+mmlu,gpt-api,63,191,80,239
+mmlu,llama70-api,75,230,80,239
+mmlu,gpt4o-api,63,188,80,239
